@@ -16,7 +16,7 @@
 
 ## 运行要求
 
-- Node.js 22.19 或更高版本，或 Node.js 24+
+- Node.js 22.19+（22.x 版本线），或 Node.js 24+
 - DeepSeek Harness `0.1.0-rc.7`
 - 可用的 DSH `web` profile
 
@@ -31,6 +31,8 @@ npx @deepseek-ai/dsh --profile web
 ```
 
 安装后需要重启 Web 服务。配置输出中应出现 `# == look-here` 层；默认访问地址为 `http://127.0.0.1:3080`。
+
+如果需要可复现安装，可以在 GitHub spec 后追加 `#<commit-or-tag>`。
 
 ## 从本地源码安装
 

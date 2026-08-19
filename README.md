@@ -16,7 +16,7 @@ Look Here is a selection-first plugin for the [DeepSeek Harness](https://github.
 
 ## Requirements
 
-- Node.js 22.19 or newer, or Node.js 24+
+- Node.js 22.19+ on the 22.x release line, or Node.js 24+
 - DeepSeek Harness `0.1.0-rc.7`
 - A DSH `web` profile
 
@@ -31,6 +31,8 @@ npx @deepseek-ai/dsh --profile web
 ```
 
 Restart the Web service after installation. The dumped config should include a `# == look-here` layer, and the UI is available at `http://127.0.0.1:3080` by default.
+
+For a reproducible installation, append `#<commit-or-tag>` to the GitHub spec.
 
 ## Install from a local checkout
 
