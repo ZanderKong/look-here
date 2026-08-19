@@ -16,7 +16,7 @@
 
 ## 运行要求
 
-- Node.js 18 或更高版本
+- Node.js 22.19 或更高版本，或 Node.js 24+
 - DeepSeek Harness `0.1.0-rc.7`
 - 可用的 DSH `web` profile
 

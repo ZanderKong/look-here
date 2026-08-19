@@ -16,7 +16,7 @@ Look Here is a selection-first plugin for the [DeepSeek Harness](https://github.
 
 ## Requirements
 
-- Node.js 18 or newer
+- Node.js 22.19 or newer, or Node.js 24+
 - DeepSeek Harness `0.1.0-rc.7`
 - A DSH `web` profile
 

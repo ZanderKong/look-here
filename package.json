@@ -49,6 +49,6 @@
   "homepage": "https://github.com/ZanderKong/look-here#readme",
   "license": "MIT",
   "engines": {
-    "node": ">=18"
+    "node": "^22.19.0 || >=24.0.0"
   }
 }
