@@ -1,0 +1,4 @@
+# look-here 的配置层：插入插件行（跟随 bundle 安装到任意 profile）
+- insert:
+    - id: look-here-dsh
+      name: look-here
